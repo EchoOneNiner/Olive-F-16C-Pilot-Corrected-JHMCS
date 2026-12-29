@@ -1,7 +1,5 @@
 **[Join Echo's Falcon Works Discord](https://discord.com/invite/Rv9mefpuxU)**
 
-# Line Jet - Olive F-16C Pilot and Corrected JHMCS
-
 Olive green flight gear for the pilot of the DCS F-16C, in the cockpit and on the external model, with small changes to the JHMCS helmet. Works with and without the PoBIT F-16V.
 
 ![Olive pilot](https://github.com/user-attachments/assets/aa11611c-9970-4c3e-93e1-610cf0a312fe)
